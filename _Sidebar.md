@@ -1,9 +1,9 @@
-- **[Home](https://github.com/IGAWorksDev/kubernetesGuideWiki/wiki)**
-- [Basic](https://github.com/IGAWorksDev/kubernetesGuideWiki/wiki/Basic)
-- [클러스터생성](https://github.com/IGAWorksDev/kubernetesGuideWiki/wiki/SetupCluster)
-  - [생성전 준비](https://github.com/IGAWorksDev/kubernetesGuideWiki/wiki/SetupCluster#0-prepare-to-bastion-node)
-  - [생성방법](https://github.com/IGAWorksDev/kubernetesGuideWiki/wiki/SetupCluster#1-how-to-create-eks-cluster-%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C%EB%A7%81%ED%81%AC)
-- [Kubectl](https://github.com/IGAWorksDev/kubernetesGuideWiki/wiki/Kubectl)
-  - [치트시트](https://github.com/IGAWorksDev/kubernetesGuideWiki/wiki/Kubectl#cheat-sheet)
-- [Helm](https://github.com/IGAWorksDev/kubernetesGuideWiki/wiki/Helm)
-  - [Usage](https://github.com/IGAWorksDev/kubernetesGuideWiki/wiki/Helm#usage)
+- **[Home](https://github.com/magiell/SummaryOfK8s/wiki)**
+- [Basic](https://github.com/magiell/SummaryOfK8s/wiki/Basic)
+- [클러스터생성](https://github.com/magiell/SummaryOfK8s/wiki/SetupCluster)
+  - [생성전 준비](https://github.com/magiell/SummaryOfK8s/wiki/SetupCluster#0-prepare-to-bastion-node)
+  - [생성방법](https://github.com/magiell/SummaryOfK8s/wiki/SetupCluster#1-how-to-create-eks-cluster-%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C%EB%A7%81%ED%81%AC)
+- [Kubectl](https://github.com/magiell/SummaryOfK8s/wiki/Kubectl)
+  - [치트시트](https://github.com/magiell/SummaryOfK8s/wiki/Kubectl#cheat-sheet)
+- [Helm](https://github.com/magiell/SummaryOfK8s/wiki/Helm)
+  - [Usage](https://github.com/magiell/SummaryOfK8s/wiki/Helm#usage)
